@@ -1,0 +1,75 @@
+:root {
+    --se-primary: #2563eb;
+    --se-dark: #0f172a;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #1e293b;
+    background-color: #ffffff;
+}
+
+.brand-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #1d4ed8 0%, #3730a3 100%);
+}
+
+.extra-small {
+    font-size: 0.78rem;
+}
+
+.category-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.08) !important;
+}
+
+.category-icon {
+    width: 52px;
+    height: 52px;
+}
+
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.1) !important;
+}
+
+.product-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.mini-thumb {
+    width: 72px;
+    height: 56px;
+    object-fit: cover;
+}
+
+.cta-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+}
+
+.footer-links li {
+    margin-bottom: 0.45rem;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
