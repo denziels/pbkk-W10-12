@@ -71,3 +71,9 @@ shopease/
    - **Tentang Kami:** `http://localhost:8080/about`
    - **Kontak:** `http://localhost:8080/contact`
    - **Katalog:** `http://localhost:8080/catalog`
+
+## Screenshot
+<img width="1440" height="787" alt="Screenshot 2026-12-22 at 18 10 23" src="https://github.com/user-attachments/assets/c13d126a-6d7d-4b7f-b59d-8535d877e970" />
+<img width="1440" height="788" alt="Screenshot 2026-12-22 at 18 10 42" src="https://github.com/user-attachments/assets/4044b7b9-4695-495c-a1a1-1a81cf9c7d08" />
+<img width="1440" height="787" alt="Screenshot 2026-12-22 at 18 11 07" src="https://github.com/user-attachments/assets/f0be70ed-f9c6-4e25-8106-1e45119ba493" />
+<img width="1440" height="788" alt="Screenshot 2026-12-22 at 18 11 21" src="https://github.com/user-attachments/assets/500391ee-a069-48a6-bf2c-e04c80f947f0" />
